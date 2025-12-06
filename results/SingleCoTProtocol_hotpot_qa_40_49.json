@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-03T22:35:42.558782",
+    "accuracy": 0.9,
+    "correct_count": 9,
+    "total_count": 10,
+    "prompt_tokens": 457026,
+    "completion_tokens": 60498,
+    "total_tokens": 517524
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The ancestors that include Gordon and Irish Setters refer to the Scotch Collie breed, as noted in the description of its origins. The Manchester Terrier does not mention Gordon and Irish Setters in its ancestry. Therefore, the correct dog with those specific ancestral ties is the Scotch Collie.\n\nFinal Answer: Scotch Collie"
+        }
+      ],
+      "final_answer": "Scotch Collie",
+      "ground_truth": "Scotch Collie",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Where is the company that Sachin Warrier worked for as a software engineer headquartered? ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Sachin Warrier worked as a software engineer for Tata Consultancy Services. The company's name indicates that it is an Indian multinational firm. Specifically, Tata Consultancy Services is headquartered in Mumbai, Maharashtra, India.\n\nFinal Answer: Mumbai, Maharashtra"
+        }
+      ],
+      "final_answer": "Mumbai, Maharashtra",
+      "ground_truth": "Mumbai",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Japanese manga series based on a 16-year-old high school student Ichitaka Seto is called \"I\"s\". It was written and illustrated by Masakazu Katsura, who was born on December 10, 1962. Therefore, the series is created by someone born in that specific year.\n\nFinal Answer: 1962"
+        }
+      ],
+      "final_answer": "1962",
+      "ground_truth": "1962",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Giuseppe Arimondi lost his life during the Battle of Adwa, which was a decisive defeat for Italy in the First Italo-Ethiopian War. This battle secured Ethiopian sovereignty by defeating Italian colonial ambitions and maintaining Ethiopia's independence. The victory at Adwa was pivotal in ensuring that Ethiopia was not colonized by European powers. Therefore, his death was significant in the context of preserving Ethiopian independence.\n\nFinal Answer: Ethiopian sovereignty"
+        }
+      ],
+      "final_answer": "Ethiopian sovereignty",
+      "ground_truth": "sovereignty",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under Vice President Nelson Rockefeller. This is indicated by the context provided, which states that Balk worked for Rockefeller's committee during his time. Therefore, I can conclude that the Vice President he served under was Nelson Rockefeller.\n\nFinal Answer: Nelson Rockefeller"
+        }
+      ],
+      "final_answer": "Nelson Rockefeller",
+      "ground_truth": "Nelson Rockefeller",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Dirleton Castle is the medieval fortress mentioned in the question, which is located in Dirleton, East Lothian. According to the context provided, Dirleton Castle lies to the south of Yellowcraigs, a coastal area. Therefore, the answer to the question about what coastal area borders the fortress is Yellowcraigs.\n\nFinal Answer: Yellowcraigs"
+        }
+      ],
+      "final_answer": "Yellowcraigs",
+      "ground_truth": "Yellowcraig",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The song \"To Know Him Is to Love Him\" was written by Phil Spector. It was inspired by the words on his father's tombstone. This song is also noted as the first track on the box set \"Back to Mono.\" Therefore, the writer of the song who is associated with this box set is Phil Spector.\n\nFinal Answer: Phil Spector"
+        }
+      ],
+      "final_answer": "Phil Spector",
+      "ground_truth": "Phil Spector",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What type of forum did a former Soviet statesman initiate?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The former Soviet statesman Mikhail Gorbachev initiated the World Summit of Nobel Peace Laureates. This forum serves as a platform for Nobel Peace Laureates and their organizations to come together to discuss global issues and promote peace and human well-being. It acts as an independent, non-profit organization that conducts summits yearly to facilitate dialogue among leaders dedicated to peace. \n\nFinal Answer: forum for Nobel Peace Laureates"
+        }
+      ],
+      "final_answer": "forum for Nobel Peace Laureates",
+      "ground_truth": "Organizations could come together to address global issues",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Ferocactus and Silene both types of plant?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Both Ferocactus and Silene are types of flowering plants, but they belong to different families. Ferocactus is a genus of cacti, while Silene is a genus in the family Caryophyllaceae. Despite their differences in classification and characteristics, they are both part of the broader group of angiosperms (flowering plants). Therefore, the answer to the question is affirmative. \n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "yes",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The English Electric Canberra is a British first-generation jet-powered medium bomber that entered service in May 1951, which would be after World War II. However, the context mentions that No. 2 Squadron RAAF, equipped with the Canberra jets, saw action during the Vietnam War and earlier conflicts like the Malayan Emergency. Although the Canberra itself didn't see action during WWII, it represents the evolution of bomber aircraft in that period.\n\nFinal Answer: English Electric Canberra"
+        }
+      ],
+      "final_answer": "English Electric Canberra",
+      "ground_truth": "English Electric Canberra",
+      "is_correct": true
+    }
+  ]
+}

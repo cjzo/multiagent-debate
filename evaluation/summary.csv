@@ -1,0 +1,5 @@
+protocol,accuracy,correct,total,prompt_tokens,completion_tokens,total_tokens,tokens_per_question
+Congress,0.55,55,100,5664269,740245,6404514,64045.14
+British,0.56,56,100,6050841,801872,6852713,68527.13
+CoT,0.66,66,100,5120713,664653,5785366,57853.66
+Socratic,0.57,57,100,5344668,684618,6029286,60292.86

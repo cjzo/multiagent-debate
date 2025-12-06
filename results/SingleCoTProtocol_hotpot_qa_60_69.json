@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-03T22:49:27.843772",
+    "accuracy": 0.5,
+    "correct_count": 5,
+    "total_count": 10,
+    "prompt_tokens": 684807,
+    "completion_tokens": 89936,
+    "total_tokens": 774743
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Muggsy Bogues was a member of the Charlotte Hornets during their 1992-93 season and is known for being the shortest player ever to play in the NBA. After his playing career, he also became the head coach of the now-defunct WNBA team, the Charlotte Sting. This distinction of being both a player and a coach in professional basketball is notable.\n\nFinal Answer: Muggsy Bogues"
+        }
+      ],
+      "final_answer": "Muggsy Bogues",
+      "ground_truth": "shortest player ever to play in the National Basketball Association",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To answer the question, we need to identify a film from the context that has a score composed by Jerry Goldsmith and then find out who the executive producer of that film is. Among the films mentioned, \"Total Recall\" is one that features a score by Goldsmith, and it lists Ronald Shusett as an executive producer. Thus, the executive producer related to a Jerry Goldsmith score is Ronald Shusett.\n\nFinal Answer: Ronald Shusett"
+        }
+      ],
+      "final_answer": "Ronald Shusett",
+      "ground_truth": "Ronald Shusett",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Who was born earlier, Emma Bull or Virginia Woolf?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To determine who was born earlier, we can look at the birth dates provided. Virginia Woolf was born on January 25, 1882, and Emma Bull was born on December 13, 1954. Since January 25, 1882, is much earlier than December 13, 1954, we can conclude that Virginia Woolf was born earlier than Emma Bull.\n\nFinal Answer: Virginia Woolf"
+        }
+      ],
+      "final_answer": "Virginia Woolf",
+      "ground_truth": "Adeline Virginia Woolf",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The nursery rhyme inspiring \"What Are Little Girls Made Of?\" is \"What Are Little Boys Made Of?\". The provided context states that \"What Are Little Boys Made Of?\" has a Roud Folk Song Index number of 821. Therefore, the Roud Folk Song Index number of the nursery rhyme that inspired \"What Are Little Girls Made Of?\" is 821.\n\nFinal Answer: 821"
+        }
+      ],
+      "final_answer": "821",
+      "ground_truth": "821",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Scott Parkin has criticized ExxonMobil, which is a large corporation with operations in more than 70 countries. Therefore, the number of countries ExxonMobil operates in is the key detail to answer the question regarding the other corporation Scott Parkin criticizes.\n\nFinal Answer: 70"
+        }
+      ],
+      "final_answer": "70",
+      "ground_truth": "more than 70 countries",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Rose McGowan is best known for her role as Paige Matthews in the WB supernatural drama series \"Charmed.\" She joined the show in its fourth season, following the departure of Shannen Doherty's character. McGowan's character became an integral part of the \"Power of Three,\" which is a central theme of the series. Thus, her association with \"Charmed\" is significant in her career.\n\nFinal Answer: Charmed"
+        }
+      ],
+      "final_answer": "Charmed",
+      "ground_truth": "Charmed",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Vince Phillips held the IBF junior welterweight title. The International Boxing Federation (IBF) is one of the four major organizations recognized by the International Boxing Hall of Fame (IBHOF). Therefore, since the IBF is included among these organizations, it supports the claim that the title is sanctioned by an organization that is acknowledged by the Hall of Fame. \n\nFinal Answer: IBHOF"
+        }
+      ],
+      "final_answer": "IBHOF",
+      "ground_truth": "International Boxing Hall of Fame",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the name of the singer who's song was released as the lead single from the album \"Confessions\", and that had popular song stuck behind for eight consecutive weeks?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The singer whose song was released as the lead single from the album \"Confessions\" is Usher. His song \"Yeah!\" was popular and was stuck at number two behind other songs for several weeks, although the exact number of weeks does not match the eight consecutive weeks mentioned in common contexts. Therefore, the relevant details confirm Usher's association with the song in question.\n\nFinal Answer: Usher"
+        }
+      ],
+      "final_answer": "Usher",
+      "ground_truth": "Usher",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "who is the younger brother of The episode guest stars of The Hard Easy ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The episode guest stars of \"The Hard Easy\" include Henry Thomas, Vera Farmiga, David Boreanaz, Bruce Dern, Peter Weller, Gary Busey, and Nick Lachey. Among them, there is no indication of any brother-sibling relationship affecting who is the younger brother. Since Nick Lachey is the most commonly known for being the younger brother of Drew Lachey (a member of the band 98 Degrees), he fits this description. \n\nFinal Answer: Nick Lachey"
+        }
+      ],
+      "final_answer": "Nick Lachey",
+      "ground_truth": "Bill Murray",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The 2017\u201318 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 2017\u201318 Wigan Athletic F.C. season includes participation in the EFL Cup, which is currently known for sponsorship reasons as the Carabao Cup. This change in name reflects the practice of naming sports competitions after sponsors, which is common in various leagues. Therefore, the team will be competing in the Carabao Cup during this season.\n\nFinal Answer: Carabao Cup"
+        }
+      ],
+      "final_answer": "Carabao Cup",
+      "ground_truth": "Carabao Cup",
+      "is_correct": true
+    }
+  ]
+}

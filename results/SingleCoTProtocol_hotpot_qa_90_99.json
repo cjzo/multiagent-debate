@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-03T23:10:02.973729",
+    "accuracy": 0.8,
+    "correct_count": 8,
+    "total_count": 10,
+    "prompt_tokens": 996014,
+    "completion_tokens": 131649,
+    "total_tokens": 1127663
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "Andrew Jaspan was the co-founder of what not-for-profit media outlet?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Andrew Jaspan was the co-founder of \"The Conversation\", an independent not-for-profit media outlet that sources content from the academic and research community. This media outlet was launched in March 2011. His role as Editor-in-Chief continued until March 2017, further establishing the platform's significance in providing analytical news. \n\nFinal Answer: The Conversation"
+        }
+      ],
+      "final_answer": "The Conversation",
+      "ground_truth": "The Conversation",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which American film director hosted the 18th Independent Spirit Awards in 2002?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 18th Independent Spirit Awards in 2002 were hosted by John Waters. The context explicitly states that \"it was hosted by John Waters.\" Therefore, he is the American film director in question.\n\nFinal Answer: John Waters"
+        }
+      ],
+      "final_answer": "John Waters",
+      "ground_truth": "John Waters",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Where does the hotel and casino located in which Bill Cosby's third album was recorded?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The question asks about the location of the hotel and casino where Bill Cosby's third album was recorded. According to the provided context, his third album \"Why Is There Air?\" was recorded at the Flamingo Hotel in Las Vegas, Nevada. Therefore, the answer to the question is the Flamingo Hotel. \n\nFinal Answer: Flamingo Hotel"
+        }
+      ],
+      "final_answer": "Flamingo Hotel",
+      "ground_truth": "Las Vegas Strip in Paradise",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Do the drinks Gibson and Zurracapote both contain gin?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Gibson cocktail is specifically made with gin and vermouth, which means it contains gin. On the other hand, Zurracapote is primarily made with red wine, fruit, sugar, and spices, and does not traditionally include gin. Therefore, while Gibson contains gin, Zurracapote does not.\n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The annual documentary film festival that is presented in association with the London Review of Books is the London International Documentary Festival (LIDF). According to the context, this festival takes place in the months of March and April. Therefore, it is held in March and April. \n\nFinal Answer: March and April"
+        }
+      ],
+      "final_answer": "March and April",
+      "ground_truth": "March and April",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Tysons Galleria is located in what county?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Tysons Galleria is located in McLean, Virginia, which is in Fairfax County. The context specifically states that Tysons Galleria is situated at 2001 International Drive, McLean, Virginia, confirming its location within Fairfax County. Therefore, the answer to the question of what county Tysons Galleria is located in is Fairfax County.\n\nFinal Answer: Fairfax County"
+        }
+      ],
+      "final_answer": "Fairfax County",
+      "ground_truth": "Fairfax County",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Bordan Tkachuk was the CEO of a company that provides what sort of products?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Bordan Tkachuk was the former CEO of Viglen, a company that provides IT products and services. These include storage systems, servers, workstations, and data/voice communications equipment and services. Therefore, the products associated with Bordan Tkachuk's leadership revolve around technology and IT solutions.\n\nFinal Answer: IT products and services"
+        }
+      ],
+      "final_answer": "IT products and services",
+      "ground_truth": "IT products and services",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Lev Yilmaz is known for his work in animation through his animated comic series \"Tales of Mere Existence.\" In contrast, Pamela B. Green is recognized for her work in filmmaking but does not specialize in animation. Therefore, Lev Yilmaz is the filmmaker known for animation. \n\nFinal Answer: Lev Yilmaz"
+        }
+      ],
+      "final_answer": "Lev Yilmaz",
+      "ground_truth": "Levni Yilmaz",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In which city is the ambassador of the Rabat-Sal\u00e9-K\u00e9nitra administrative region to China based?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The ambassador of the Rabat-Sal\u00e9-K\u00e9nitra administrative region to China would be based in Beijing, as this is where the Moroccan ambassador to China is located. Since Rabat is the capital city of Morocco, it is logical to conclude that the ambassador for this region would operate from the embassy in the country's capital in relation to diplomatic matters with China.\n\nFinal Answer: Beijing"
+        }
+      ],
+      "final_answer": "Beijing",
+      "ground_truth": "Beijing",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Yingkou and Fuding the same level of city?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Yingkou is a prefecture-level city, while Fuding is a county-level city. This indicates that Yingkou is at a higher administrative level compared to Fuding. Therefore, they are not the same level of city. \n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    }
+  ]
+}

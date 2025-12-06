@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-03T23:02:58.324089",
+    "accuracy": 0.7,
+    "correct_count": 7,
+    "total_count": 10,
+    "prompt_tokens": 892863,
+    "completion_tokens": 117202,
+    "total_tokens": 1010065
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the county seat of the county where East Lempster, New Hampshire is located?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "East Lempster is located in Sullivan County, New Hampshire. The county seat of Sullivan County is Newport, which is identified as the administrative center for the county. Therefore, the county seat where East Lempster is located is Newport.\n\nFinal Answer: Newport"
+        }
+      ],
+      "final_answer": "Newport",
+      "ground_truth": "Newport",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The rock singer Robert C. Seger, who was born on May 6, 1945, is best known by his stage name Bob Seger. His career spans several decades, during which he has released numerous albums, including the 11th album \"Against the Wind.\" This context confirms that \"Bob Seger\" is the name associated with the singer in question.\n\nFinal Answer: Bob Seger"
+        }
+      ],
+      "final_answer": "Bob Seger",
+      "ground_truth": "Bob Seger",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Rostker v. Goldberg case addressed the constitutionality of requiring only men to register for the draft. The Supreme Court upheld this practice, stating that it did not violate the equal protection component of the due process clause. This meant that the gender distinction in the draft registration process was constitutional, allowing the government to fill armed forces vacancies exclusively with men. Thus, the ruling supported the existing law that applied only to male registrants. \n\nFinal Answer: conscription for men"
+        }
+      ],
+      "final_answer": "conscription for men",
+      "ground_truth": "Conscription",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Handi-Snacks are sold by Mondelez International, which is an American multinational confectionery, food, and beverage company based in Illinois. The question specifically asks for the company that sells Handi-Snacks, and the context clearly indicates that Mondelez International is the correct answer. Therefore, the answer is straightforward based on the information provided. \n\nFinal Answer: Mondelez International"
+        }
+      ],
+      "final_answer": "Mondelez International",
+      "ground_truth": "Mondelez International, Inc.",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What was the name of a woman from the book titled \"Their Lives: The Women Targeted by the Clinton Machine \" and was also a former white house intern?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The book \"Their Lives: The Women Targeted by the Clinton Machine\" recounts the stories of several women who were associated with Bill Clinton. One of the women included in the book is Monica Lewinsky, who was also a former White House intern involved in a significant scandal with Clinton. Therefore, the answer should be her name, as she fits both criteria.\n\nFinal Answer: Monica Lewinsky"
+        }
+      ],
+      "final_answer": "Monica Lewinsky",
+      "ground_truth": "Monica Lewinsky",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To identify the birth year of the American lawyer, lobbyist, and political consultant who was a senior member of Donald Trump's presidential campaign, we refer to the context provided about Paul Manafort. In the text, it states that Paul Manafort was born on April 1, 1949. \n\nFinal Answer: April 1, 1949"
+        }
+      ],
+      "final_answer": "April 1, 1949",
+      "ground_truth": "April 1, 1949",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In what year was the novel that Louren\u00e7o Mutarelli based \"Nina\" on based first published?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The novel that Louren\u00e7o Mutarelli based \"Nina\" on is \"Crime and Punishment\" by Fyodor Dostoyevsky. According to the context provided, \"Crime and Punishment\" was first published in 1866. Therefore, the year of publication is 1866.\n\nFinal Answer: 1866"
+        }
+      ],
+      "final_answer": "1866",
+      "ground_truth": "1866",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Where are Teide National Park and Garajonay National Park located?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Teide National Park is located on the island of Tenerife, one of the Canary Islands in Spain. Conversely, Garajonay National Park is situated on the island of La Gomera, which is also part of the Canary Islands. Both parks are renowned natural sites within their respective islands.\n\nFinal Answer: Tenerife and La Gomera"
+        }
+      ],
+      "final_answer": "Tenerife and La Gomera",
+      "ground_truth": "Canary Islands, Spain",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "How many copies of Roald Dahl's variation on a popular anecdote sold?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The context mentions that Roald Dahl's books have sold more than 250 million copies worldwide, but it does not specify the sales figures for any individual story, including \"Mrs. Bixby and the Colonel's Coat.\" Therefore, it is impossible to determine how many copies of this specific story sold based on the provided information.\n\nFinal Answer: unknown"
+        }
+      ],
+      "final_answer": "unknown",
+      "ground_truth": "250 million",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What occupation do Chris Menges and Aram Avakian share?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Both Chris Menges and Aram Avakian are associated with the film industry as directors. Menges is recognized as a cinematographer and director, while Avakian is known for his work as a film editor and director. This shared role of directing is the common occupation they both have in the context of filmmaking.\n\nFinal Answer: director"
+        }
+      ],
+      "final_answer": "director",
+      "ground_truth": "director",
+      "is_correct": true
+    }
+  ]
+}

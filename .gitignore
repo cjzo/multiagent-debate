@@ -1,14 +1,1 @@
 .env
-.env.*
-*.env
-*.env.local
-venv/
-__pycache__/
-*.pyc
-*.pyo
-.venv/
-env/
-analysis/
-evaluation/
-results/
-results_old/

@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-03T22:26:47.501285",
+    "accuracy": 0.7,
+    "correct_count": 7,
+    "total_count": 10,
+    "prompt_tokens": 342659,
+    "completion_tokens": 43908,
+    "total_tokens": 386567
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "When was Poison's album \"Shut Up, Make Love\" released?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The song \"Shut Up, Make Love\" is by the American rock band Poison. It was released as the first single from their 2000 album \"Crack a Smile...and More!\" which came out on March 14, 2000. Therefore, the release date of Poison's album related to the song is March 14, 2000.\n\nFinal Answer: March 14, 2000"
+        }
+      ],
+      "final_answer": "March 14, 2000",
+      "ground_truth": "2000",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Buck-Tick is a Japanese rock band formed in Fujioka, Gunma. Since the context mentions their origin, we can identify that they hail from Japan. Therefore, the answer to the question about Buck-Tick's origin is clear.\n\nFinal Answer: Japan"
+        }
+      ],
+      "final_answer": "Japan",
+      "ground_truth": "Fujioka, Gunma",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which  French ace pilot and adventurer fly L'Oiseau Blanc",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "L'Oiseau Blanc was flown by two renowned French aviators: Charles Nungesser and Fran\u00e7ois Coli. Both of them were experienced pilots who had previously served in World War I. Their flight aimed to secure the Orteig Prize by completing the first non-stop transatlantic flight from Paris to New York. Thus, the answer to the question of which French ace pilot flew L'Oiseau Blanc points to these two heroes.\n\nFinal Answer: Charles Nungesser and Fran\u00e7ois Coli"
+        }
+      ],
+      "final_answer": "Charles Nungesser and Fran\u00e7ois Coli",
+      "ground_truth": "Charles Eug\u00e8ne",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Freakonomics and In the Realm of the Hackers both American documentaries?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Freakonomics is an American documentary film based on the book by Steven Levitt and Stephen Dubner, while In the Realm of the Hackers is an Australian documentary about a hacker community in Melbourne. Therefore, only Freakonomics qualifies as an American documentary. \n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which band, Letters to Cleo or Screaming Trees, had more members?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To determine which band had more members, we look at the membership details provided. Letters to Cleo consists of six members: Kay Hanley, Greg McKenna, Michael Eisenstein, Stacy Jones, Scott Riebling, and Tom Polce. On the other hand, Screaming Trees, including the founding members and changes, originally had four members and later a fifth member, totaling five. Therefore, Letters to Cleo has more members than Screaming Trees.\n\nFinal Answer: Letters to Cleo"
+        }
+      ],
+      "final_answer": "Letters to Cleo",
+      "ground_truth": "Letters to Cleo",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Russian Civil War concluded in 1923, during which the Bolsheviks solidified their control over Russia. Following the war, the Red Army defeated the remaining White forces and other adversaries, ensuring Bolshevik dominance. Alexander Kerensky himself was not defeated in a military sense, but his government was overthrown, leading to his exile. Thus, the civil war's end can be linked to the final defeat of anti-Bolshevik forces.\n\nFinal Answer: 1923"
+        }
+      ],
+      "final_answer": "1923",
+      "ground_truth": "October 1922",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Seven Brief Lessons on Physics was written by Carlo Rovelli, who is noted to have worked in France since 2000. The context provided specifically states that he has been in France since that year, indicating when he began his professional activities there. Thus, the answer is straightforward based on the information given.\n\nFinal Answer: 2000"
+        }
+      ],
+      "final_answer": "2000",
+      "ground_truth": "2000",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Livesey Hall War Memorial commemorates the fallen of both World War I and World War II. World War II is the war that had over 60 million casualties. Therefore, the Livesey Hall War Memorial includes remembrance for those who lost their lives during that war. \n\nFinal Answer: World War II"
+        }
+      ],
+      "final_answer": "World War II",
+      "ground_truth": "World War II",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Elko Regional Airport is located in Elko County, Nevada, while Gerald R. Ford International Airport is located in Cascade Township, Michigan. Therefore, they are not both in Michigan; only Gerald R. Ford International Airport is in Michigan. \n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Ralph Hefferline was a psychology professor at a university that is located in what city?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Ralph Hefferline was a psychology professor at Columbia University. Columbia University is located in New York City. Therefore, the city where Hefferline taught is New York City.\n\nFinal Answer: New York City"
+        }
+      ],
+      "final_answer": "New York City",
+      "ground_truth": "New York City",
+      "is_correct": true
+    }
+  ]
+}

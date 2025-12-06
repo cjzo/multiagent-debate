@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-03T22:13:19.173488",
+    "accuracy": 0.4,
+    "correct_count": 4,
+    "total_count": 10,
+    "prompt_tokens": 126027,
+    "completion_tokens": 13924,
+    "total_tokens": 139951
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The university whose main campus is in Lawrence, Kansas, and has branch campuses in the Kansas City metropolitan area is the University of Kansas. The fight song for the University of Kansas is called \"Kansas Song\" (We\u2019re From Kansas). Therefore, the name of the fight song is directly associated with the university mentioned in the question.\n\nFinal Answer: Kansas Song"
+        }
+      ],
+      "final_answer": "Kansas Song",
+      "ground_truth": "Kansas Song",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What screenwriter with credits for \"Evolution\" co-wrote a film starring Nicolas Cage and T\u00e9a Leoni?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "David Weissman is a screenwriter who has credits for the film \"Evolution\" and he also co-wrote \"The Family Man,\" which stars Nicolas Cage and T\u00e9a Leoni. Thus, he is the screenwriter referred to in the question. \n\nFinal Answer: David Weissman"
+        }
+      ],
+      "final_answer": "David Weissman",
+      "ground_truth": "David Weissman",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Guns N' Roses released the song \"Oh My God\" in 1999 as a promo for the soundtrack of the film \"End of Days,\" which starred Arnold Schwarzenegger as a former New York Police detective. Therefore, the year Guns N' Roses performed this promo related to Schwarzenegger is clearly 1999.\n\nFinal Answer: 1999"
+        }
+      ],
+      "final_answer": "1999",
+      "ground_truth": "1999",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Both Random House Tower and 888 7th Avenue are mixed-use buildings in New York City. Random House Tower serves as the headquarters for Random House publishing as well as a luxury apartment complex, while 888 7th Avenue is primarily an office building housing various corporate offices including Pershing Square Capital Management. Thus, both buildings are directly associated with real estate use, either for commercial or residential purposes.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "no",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "David Beckham was recruited by Manchester United during the management of Sir Alex Ferguson, who managed the club from 1986 to 2013. Beckham made his debut for the first team in 1992 and was part of Ferguson's famous youth team known as the Class of '92. Therefore, the timeframe during which Ferguson managed the club and Beckham was recruited is from 1986 until 2013.\n\nFinal Answer: 1986 to 2013"
+        }
+      ],
+      "final_answer": "1986 to 2013",
+      "ground_truth": "from 1986 to 2013",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Brown State Fishing Lake is located in Brown County, Kansas, which is part of the United States. According to the 2010 census, the population of Brown County was 9,984. Therefore, the country (the United States) has a population of over 300 million inhabitants (as the total U.S. population far exceeds that of Brown County). \n\nFinal Answer: over 300 million"
+        }
+      ],
+      "final_answer": "over 300 million",
+      "ground_truth": "9,984",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Vermont Catamounts men's soccer team competes in the America East Conference. This conference was known as the North Atlantic Conference from 1988 to 1996. Therefore, the name of the conference during that time is pertinent to the question. \n\nFinal Answer: North Atlantic Conference"
+        }
+      ],
+      "final_answer": "North Atlantic Conference",
+      "ground_truth": "the North Atlantic Conference",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Giuseppe Verdi is widely recognized as a prominent opera composer, having created many well-known works in the operatic repertoire. Ambroise Thomas is also known for his contributions to opera, including notable operas such as \"Mignon\" and \"Hamlet.\" Since both individuals are composers specifically associated with opera, it is correct to affirm their status in that category.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "yes",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Roger O. Egeberg served as Assistant Secretary for Health and Scientific Affairs during the Nixon administration, which lasted from January 20, 1969, to August 9, 1974. Therefore, he served during those years. \n\nFinal Answer: 1969 to 1974"
+        }
+      ],
+      "final_answer": "1969 to 1974",
+      "ground_truth": "1969 until 1974",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Henry Roth was an American novelist, while Robert Erskine Childers was born in England. Therefore, the writer from England is Robert Erskine Childers.\n\nFinal Answer: Robert Erskine Childers"
+        }
+      ],
+      "final_answer": "Robert Erskine Childers",
+      "ground_truth": "Robert Erskine Childers DSC",
+      "is_correct": false
+    }
+  ]
+}

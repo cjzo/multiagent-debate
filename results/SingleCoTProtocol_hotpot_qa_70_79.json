@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-03T22:55:57.160257",
+    "accuracy": 0.5,
+    "correct_count": 5,
+    "total_count": 10,
+    "prompt_tokens": 792180,
+    "completion_tokens": 103646,
+    "total_tokens": 895826
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the \"Teen Titans\"?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Tara Strong's major voice role in an animated series based on the DC Comics fictional superhero team, the \"Teen Titans,\" is in the series \"Teen Titans\" where she voices the character Raven. This aligns with the context provided, which mentions her involvement in both \"Teen Titans\" and its spin-off, \"Teen Titans Go!\". Thus, her role as Raven in either of these series qualifies as her major voice work related to the Teen Titans. \n\nFinal Answer: Raven"
+        }
+      ],
+      "final_answer": "Raven",
+      "ground_truth": "Teen Titans Go!",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the inhabitant of the city where  122nd SS-Standarte was formed in2014",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 122nd SS-Standarte was formed in Strasbourg. In 2014, the city had a population of approximately 276,170 inhabitants. Therefore, the answer is based on this population figure. \n\nFinal Answer: 276170 inhabitants"
+        }
+      ],
+      "final_answer": "276170 inhabitants",
+      "ground_truth": "276,170 inhabitants",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "During Oranjegekte and Koningsdag, people in the Netherlands predominantly wear clothing in the color orange. This orange attire symbolizes their national pride and is linked to the royal House of Orange-Nassau. The celebration is marked by the decoration of spaces and personal attire in this vibrant color during major events, especially on the king's birthday.\n\nFinal Answer: orange"
+        }
+      ],
+      "final_answer": "orange",
+      "ground_truth": "orange",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What was the name of the 1996 loose adaptation of William Shakespeare's \"Romeo & Juliet\" written by James Gunn?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The name of the 1996 loose adaptation of William Shakespeare's \"Romeo & Juliet\" written by James Gunn is \"Tromeo and Juliet.\" This film was produced by Troma Entertainment and directed by Lloyd Kaufman, and it is recognized as a transgressive romantic comedy.\n\nFinal Answer: Tromeo and Juliet"
+        }
+      ],
+      "final_answer": "Tromeo and Juliet",
+      "ground_truth": "Tromeo and Juliet",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Robert Suettinger served as the national intelligence officer for East Asia at the National Intelligence Council during the presidency of Bill Clinton, who was the former Governor of Arkansas. Clinton held the governorship prior to his presidency and was in office during Suettinger's term as a national intelligence officer. Thus, Suettinger was the national intelligence officer under Governor Clinton. \n\nFinal Answer: Bill Clinton"
+        }
+      ],
+      "final_answer": "Bill Clinton",
+      "ground_truth": "William Jefferson Clinton",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To answer the question, we need to identify an American surfer who fits the criteria of being Hawaiian, born on October 18, 1992, and who has won the Rip Curl Pro Portugal. The surfer John John Florence fits these descriptors; he was born on that date and hails from Hawaii. Additionally, he won the event in 2016, as noted in the context provided. Therefore, he is the correct answer.\n\nFinal Answer: John John Florence"
+        }
+      ],
+      "final_answer": "John John Florence",
+      "ground_truth": "John John Florence",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To find the middle name of the actress who plays Bobbi Bacha in \"Suburban Madness,\" we need to identify the actress. The context states that Sela Ward plays the character Bobbi Bacha. Therefore, we look for Sela Ward's middle name. The data does not provide her middle name explicitly, indicating it may not be commonly known or sourced. Based on common knowledge, Sela Ward's full name includes only her first and last name, and she does not have a widely known middle name.\n\nFinal Answer: N/A"
+        }
+      ],
+      "final_answer": "N/A",
+      "ground_truth": "Ann",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Alvaro Mexia had a diplomatic mission to the native populations living south of St. Augustine in Florida, specifically with the Ais tribe. This mission resulted in a \"Period of Friendship\" between the Spanish and the Ais. Therefore, it is clear that the Ais were the indigenous group he engaged with during his diplomatic efforts.\n\nFinal Answer: Ais"
+        }
+      ],
+      "final_answer": "Ais",
+      "ground_truth": "Apalachees",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What nationality were social anthropologists Alfred Gell and Edmund Leach?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Alfred Gell was a British social anthropologist, as indicated by his nationality mentioned in the context. Similarly, Edmund Leach was also a British social anthropologist. Both were noted for their contributions to anthropology while being from the same country.\n\nFinal Answer: British"
+        }
+      ],
+      "final_answer": "British",
+      "ground_truth": "British",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In which year was the King who made the 1925 Birthday Honours born?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 1925 Birthday Honours were made by King George V. King George V was born on 3 June 1865. Therefore, the year he was born is 1865. \n\nFinal Answer: 1865"
+        }
+      ],
+      "final_answer": "1865",
+      "ground_truth": "1865",
+      "is_correct": true
+    }
+  ]
+}
