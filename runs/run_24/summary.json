@@ -1,0 +1,30 @@
+{
+  "run_id": 24,
+  "timestamp": "2025-12-06T00:06:18.605822",
+  "protocols": {
+    "CoT": {
+      "accuracy": 0.66,
+      "prompt_tokens": 150330,
+      "completion_tokens": 7343,
+      "total_tokens": 157673
+    },
+    "Socratic": {
+      "accuracy": 0.57,
+      "prompt_tokens": 375163,
+      "completion_tokens": 28046,
+      "total_tokens": 403209
+    },
+    "Congress": {
+      "accuracy": 0.54,
+      "prompt_tokens": 693689,
+      "completion_tokens": 83054,
+      "total_tokens": 776743
+    },
+    "British": {
+      "accuracy": 0.65,
+      "prompt_tokens": 1077587,
+      "completion_tokens": 143536,
+      "total_tokens": 1221123
+    }
+  }
+}

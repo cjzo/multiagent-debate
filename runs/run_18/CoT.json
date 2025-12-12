@@ -1,0 +1,1315 @@
+{
+  "metadata": {
+    "protocol": "SingleCoTProtocol",
+    "dataset": "hotpot_qa",
+    "timestamp": "2025-12-05T17:16:58.040797",
+    "accuracy": 0.65,
+    "correct_count": 65,
+    "total_count": 100,
+    "prompt_tokens": 150330,
+    "completion_tokens": 7286,
+    "total_tokens": 157616
+  },
+  "results": [
+    {
+      "protocol": "SingleCoT",
+      "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Scott Derrickson and Ed Wood were both American, as indicated by their backgrounds and nationalities. Ed Wood was specifically noted as an American filmmaker, while Scott Derrickson is identified as an American director, screenwriter, and producer. Since both individuals are from the United States, they share the same nationality.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "yes",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Shirley Temple, who portrayed Corliss Archer in the film \"Kiss and Tell,\" later held the position of United States ambassador to Ghana and to Czechoslovakia. She was also known for serving as Chief of Protocol of the United States. Therefore, the government position held by her is that of ambassador.\n\nFinal Answer: ambassador"
+        }
+      ],
+      "final_answer": "ambassador",
+      "ground_truth": "Chief of Protocol",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The question asks for a science fantasy young adult series told in first person with companion books about enslaved worlds and alien species. The \"Animorphs\" series fits this description as it features first-person narratives from multiple characters and includes companion books like \"The Hork-Bajir Chronicles,\" which tells the story of enslaved alien species. Therefore, \"Animorphs\" is the series being referred to.\n\nFinal Answer: Animorphs"
+        }
+      ],
+      "final_answer": "Animorphs",
+      "ground_truth": "Animorphs",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Laleli Mosque is located in the Laleli neighborhood of Fatih, Istanbul, while the Esma Sultan Mansion is situated in the Ortak\u00f6y neighborhood of Istanbul. These two neighborhoods are not the same; they are distinct areas within the city. Thus, the Laleli Mosque and Esma Sultan Mansion are not located in the same neighborhood. \n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Adriana Trigiani is the director of the romantic comedy \"Big Stone Gap.\" The context states that she is based in Greenwich Village, New York City. Therefore, the city of her residence is New York City. \n\nFinal Answer: New York City"
+        }
+      ],
+      "final_answer": "New York City",
+      "ground_truth": "Greenwich Village, New York City",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "2014 S/S is the debut album of a South Korean boy group that was formed by who?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The debut album \"2014 S/S\" is by the South Korean group WINNER. WINNER was formed by YG Entertainment. Therefore, the answer to the question regarding who formed the group is YG Entertainment. \n\nFinal Answer: YG Entertainment"
+        }
+      ],
+      "final_answer": "YG Entertainment",
+      "ground_truth": "YG Entertainment",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Eenasul Fateh, known by his stage name Aladin, is a Bangladeshi-British cultural practitioner who has had a career that includes working as a former international management consultant. However, the description of helping organizations improve their performance through consulting primarily fits the context of management consulting and can be distanced from his specific career focus. Therefore, while both elements appear in the question, they relate to different subjects.\n\nFinal Answer: Eenasul Fateh"
+        }
+      ],
+      "final_answer": "Eenasul Fateh",
+      "ground_truth": "Eenasul Fateh",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Lewiston Maineiacs played their home games at the Androscoggin Bank Colis\u00e9e, which has a capacity of 4,000 people, with 3,677 seats. This information is clearly stated in the context provided about the arena. Therefore, the answer is straightforward based on the arena's seating capacity mentioned.\n\nFinal Answer: 4,000"
+        }
+      ],
+      "final_answer": "4,000",
+      "ground_truth": "3,677 seated",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Who is older, Annie Morton or Terry Richardson?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Annie Morton was born on October 8, 1970, while Terry Richardson was born on August 14, 1965. This means that Terry Richardson is older than Annie Morton by approximately five years. \n\nFinal Answer: Terry Richardson"
+        }
+      ],
+      "final_answer": "Terry Richardson",
+      "ground_truth": "Terry Richardson",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Local H and For Against both from the United States?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Local H is described as an American rock band from Zion, Illinois, indicating that it is based in the United States. For Against is also stated to be from Lincoln, Nebraska, which confirms that it is a United States band as well. Therefore, both bands originate from the United States.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "yes",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The university whose main campus is in Lawrence, Kansas, and has branch campuses in the Kansas City metropolitan area is the University of Kansas. The fight song for the University of Kansas is referred to as \"Kansas Song\" (We\u2019re From Kansas). Therefore, the answer to the question is the name of this fight song.\n\nFinal Answer: Kansas Song"
+        }
+      ],
+      "final_answer": "Kansas Song",
+      "ground_truth": "Kansas Song",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What screenwriter with credits for \"Evolution\" co-wrote a film starring Nicolas Cage and T\u00e9a Leoni?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "David Weissman is the screenwriter with credits for \"Evolution\" and he also co-wrote \"The Family Man,\" which stars Nicolas Cage and T\u00e9a Leoni. Therefore, he is the correct answer to the question. \n\nFinal Answer: David Weissman"
+        }
+      ],
+      "final_answer": "David Weissman",
+      "ground_truth": "David Weissman",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Guns N' Roses performed a promo for the movie \"End of Days,\" which stars Arnold Schwarzenegger as a former New York Police detective named Jericho Cane. The song \"Oh My God\" was released as a promo for the film's soundtrack in 1999. Therefore, the year Guns N' Roses performed the promo is 1999. \n\nFinal Answer: 1999"
+        }
+      ],
+      "final_answer": "1999",
+      "ground_truth": "1999",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Both Random House Tower and 888 7th Avenue are associated with real estate as they are both mixed-use towers in New York City, with the Random House Tower serving as the headquarters for the book publisher Random House and also housing luxury apartments. Meanwhile, 888 7th Avenue is primarily known as an office skyscraper that contains the corporate headquarters of Vornado Realty Trust. Hence, both structures serve roles within the real estate market, albeit in different capacities.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "no",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "David Beckham was recruited into the Manchester United youth system by Sir Alex Ferguson, who managed the club from 1986 to 2013. Therefore, the timeframe during which Ferguson managed Manchester United spans from 1986 until Beckham's departure from the club in 2003. Since Beckham began his career with United in 1992, he was under Ferguson's management for a significant portion of his early football career.\n\nFinal Answer: 1986 to 2013"
+        }
+      ],
+      "final_answer": "1986 to 2013",
+      "ground_truth": "from 1986 to 2013",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Brown State Fishing Lake is located in Brown County, Kansas, which is part of the United States. According to the 2010 census, the population of Brown County is 9,984. Therefore, the country (United States) has a population that includes this number. However, the United States is not defined by the population of Brown County alone, since it has a much larger population overall.\n\nFinal Answer: 9,984"
+        }
+      ],
+      "final_answer": "9,984",
+      "ground_truth": "9,984",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Vermont Catamounts men's soccer team competes in the America East Conference. This conference was known as the North Atlantic Conference from 1988 to 1996. Thus, to answer the question about the previous name of the conference, we refer to its former designation during that specific time period.\n\nFinal Answer: North Atlantic Conference"
+        }
+      ],
+      "final_answer": "North Atlantic Conference",
+      "ground_truth": "the North Atlantic Conference",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Both Giuseppe Verdi and Ambroise Thomas are recognized as prominent opera composers. Verdi is famous for his operas such as \"La Traviata\" and \"Rigoletto,\" while Thomas is best known for his operas \"Mignon\" and \"Hamlet.\" Their contributions significantly shaped the operatic landscape in the 19th century. Therefore, the answer to the question is that both are indeed opera composers.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "yes",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Roger O. Egeberg served as Assistant Secretary for Health and Scientific Affairs during the Nixon administration. Richard Nixon was president from January 20, 1969, to August 9, 1974, when he resigned. Therefore, Egeberg's tenure would have been during those years. \n\nFinal Answer: 1969 to 1974"
+        }
+      ],
+      "final_answer": "1969 to 1974",
+      "ground_truth": "1969 until 1974",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Henry Roth was an American writer, while Robert Erskine Childers was born in England. Thus, the writer from England is Robert Erskine Childers. \n\nFinal Answer: Robert Erskine Childers"
+        }
+      ],
+      "final_answer": "Robert Erskine Childers",
+      "ground_truth": "Robert Erskine Childers DSC",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To answer the question, we need to identify the Mexican Formula One driver who has finished on the podium besides Sergio P\u00e9rez, who is mentioned as being born in 1990. The context states that Pedro Rodr\u00edguez is the most successful Mexican driver and is noted for being the only Mexican to have won a Grand Prix. Therefore, he is the other driver who has held a podium position.\n\nFinal Answer: Pedro Rodr\u00edguez"
+        }
+      ],
+      "final_answer": "Pedro Rodr\u00edguez",
+      "ground_truth": "Pedro Rodr\u00edguez",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The song \"A Rather Blustery Day\" is sung by Jim Cummings, who is known for voicing various characters, including the character of Tails the hedgehog in the \"Sonic the Hedgehog\" series. Therefore, the singer of \"A Rather Blustery Day\" is also the voice of Tails. \n\nFinal Answer: Tails"
+        }
+      ],
+      "final_answer": "Tails",
+      "ground_truth": "Sonic",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Apple Remote was originally designed to interact with the Front Row media program. As indicated in the context, Front Row can also be controlled by the keyboard function keys on a Macintosh computer. Therefore, the keyboard function keys can act as an alternative controller for the Front Row program besides the Apple Remote.\n\nFinal Answer: keyboard function keys"
+        }
+      ],
+      "final_answer": "keyboard function keys",
+      "ground_truth": "keyboard function keys",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To determine which performance act has a higher instrument to person ratio, we examine the member count and instruments played. Wolf Alice has four members with each typically playing one instrument (guitar, bass, drums), resulting in four instruments. Badly Drawn Boy, however, is a solo artist who performs and plays multiple instruments himself. Thus, Badly Drawn Boy has a higher instrument to person ratio as he plays several instruments while being one person.\n\nFinal Answer: Badly Drawn Boy"
+        }
+      ],
+      "final_answer": "Badly Drawn Boy",
+      "ground_truth": "Badly Drawn Boy",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Kasper Schmeichel's father, Peter Schmeichel, was voted the IFFHS World's Best Goalkeeper in 1992. This recognition highlights Peter Schmeichel's excellence in his position as a goalkeeper during that year. The award signifies his status at the top level of international football. \n\nFinal Answer: IFFHS World's Best Goalkeeper"
+        }
+      ],
+      "final_answer": "IFFHS World's Best Goalkeeper",
+      "ground_truth": "World's Best Goalkeeper",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Who was the writer of These Boots Are Made for Walkin' and who died in 2007?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The writer of \"These Boots Are Made for Walkin'\" is Lee Hazlewood, as noted in the context provided. Additionally, Barton Lee Hazlewood died in 2007. Therefore, both parts of the question are answered by the same writer. \n\nFinal Answer: Lee Hazlewood"
+        }
+      ],
+      "final_answer": "Lee Hazlewood",
+      "ground_truth": "Barton Lee Hazlewood",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The 2011\u201312 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Virginia Commonwealth University (VCU) was founded in 1838. The context indicates that the 2011\u201312 VCU Rams men's basketball team was a part of this university. Therefore, the founding year of VCU is relevant to the question asked.\n\nFinal Answer: 1838"
+        }
+      ],
+      "final_answer": "1838",
+      "ground_truth": "1838",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are both Dictyosperma, and Huernia described as a genus?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Both Dictyosperma and Huernia are indeed described as genera. Dictyosperma is characterized as a monotypic genus of flowering plants in the palm family, while Huernia is a genus of stem succulents in the Apocynaceae family. Both are distinct genera with their own unique species and features. Therefore, the answer to the question is affirmative.  \n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "yes",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Kaiser Ventures was founded by Henry J. Kaiser, who is recognized as the father of modern American shipbuilding due to his establishment of the Kaiser Shipyards during World War II. Kaiser played a significant role in the shipbuilding industry and his companies, including Kaiser Steel, contributed to the war efforts. Therefore, the statement is correct.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "Henry J. Kaiser",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the name for the adventure in \"Tunnels and Trolls\", a game designed by Ken St. Andre?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The adventure in \"Tunnels and Trolls\" published by Flying Buffalo is known as \"Arena of Khazan.\" This title is mentioned explicitly in the context provided, referring to an adventure specifically made for the T&T game. \n\nFinal Answer: Arena of Khazan"
+        }
+      ],
+      "final_answer": "Arena of Khazan",
+      "ground_truth": "Arena of Khazan",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "When was Poison's album \"Shut Up, Make Love\" released?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The song \"Shut Up, Make Love\" is by the rock band Poison and was released as the first single from their 2000 album \"Crack a Smile...and More!\". The album itself was released on March 14, 2000. Therefore, since the single is part of this album, it aligns with the same release date. \n\nFinal Answer: March 14, 2000"
+        }
+      ],
+      "final_answer": "March 14, 2000",
+      "ground_truth": "2000",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Buck-Tick is a Japanese rock band. They were formed in Fujioka, Gunma, Japan in 1983. Therefore, Buck-Tick hails from Japan.\n\nFinal Answer: Japan"
+        }
+      ],
+      "final_answer": "Japan",
+      "ground_truth": "Fujioka, Gunma",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which  French ace pilot and adventurer fly L'Oiseau Blanc",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "L'Oiseau Blanc was flown by Charles Nungesser, who was a renowned French ace pilot and adventurer. He embarked on this flight alongside his partner Fran\u00e7ois Coli in an attempt to make the first non-stop transatlantic crossing. Both pilots were recognized for their heroic status in World War I aviation. Therefore, Charles Nungesser is the French ace pilot associated with L'Oiseau Blanc. \n\nFinal Answer: Charles Nungesser"
+        }
+      ],
+      "final_answer": "Charles Nungesser",
+      "ground_truth": "Charles Eug\u00e8ne",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Freakonomics and In the Realm of the Hackers both American documentaries?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Freakonomics is indeed an American documentary film based on the book of the same name, whereas In the Realm of the Hackers is an Australian documentary that focuses on the hacker community in Melbourne. Therefore, while Freakonomics is American, In the Realm of the Hackers is not. \n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which band, Letters to Cleo or Screaming Trees, had more members?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To determine which band had more members, we can list the members of each band. Letters to Cleo has six members: Kay Hanley, Greg McKenna, Michael Eisenstein, Stacy Jones, Scott Riebling, and Tom Polce. On the other hand, Screaming Trees initially had four members: Mark Lanegan, Gary Lee Conner, Van Conner, and Mark Pickerel, with Barrett Martin later joining. Therefore, Letters to Cleo had more members than Screaming Trees.\n\nFinal Answer: Letters to Cleo"
+        }
+      ],
+      "final_answer": "Letters to Cleo",
+      "ground_truth": "Letters to Cleo",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Alexander Kerensky was a key figure in the Russian Revolution, leading the Provisional Government until it was overthrown by the Bolsheviks during the October Revolution. The civil war that followed lasted until 1923, when the Red Army secured control and established the Soviet Union. Thus, he was ultimately undermined not just by the Bolsheviks but also by the ensuing conflict that solidified their power. \n\nFinal Answer: 1923"
+        }
+      ],
+      "final_answer": "1923",
+      "ground_truth": "October 1922",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Seven Brief Lessons on Physics was written by Carlo Rovelli, an Italian theoretical physicist. According to the context, he has worked in France since the year 2000. Therefore, the answer to the question is 2000.\n\nFinal Answer: 2000"
+        }
+      ],
+      "final_answer": "2000",
+      "ground_truth": "2000",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Livesey Hall War Memorial specifically commemorates the fallen of World War I and World War II. Since World War II had over 60 million casualties, it is one of the wars referenced by the memorial. Therefore, the memorial honors those who died in this catastrophic conflict. \n\nFinal Answer: World War II"
+        }
+      ],
+      "final_answer": "World War II",
+      "ground_truth": "World War II",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Elko Regional Airport is located in Elko County, Nevada, while Gerald R. Ford International Airport is located in Cascade Township, Michigan. Therefore, only Gerald R. Ford International Airport is in Michigan. Elko Regional Airport is not in Michigan.\n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Ralph Hefferline was a psychology professor at a university that is located in what city?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Ralph Hefferline was a psychology professor at Columbia University. Columbia University is located in New York City. Therefore, the city where Ralph Hefferline was a professor is New York City.\n\nFinal Answer: New York City"
+        }
+      ],
+      "final_answer": "New York City",
+      "ground_truth": "New York City",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Scotch Collie has ancestors that include Gordon and Irish Setters, as mentioned in its context. In contrast, the Manchester Terrier does not have these breeds listed as part of its ancestry. Therefore, the correct dog is the Scotch Collie.\n\nFinal Answer: Scotch Collie"
+        }
+      ],
+      "final_answer": "Scotch Collie",
+      "ground_truth": "Scotch Collie",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Where is the company that Sachin Warrier worked for as a software engineer headquartered? ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Sachin Warrier worked as a software engineer for Tata Consultancy Services. The context states that Tata Consultancy Services Limited (TCS) is headquartered in Mumbai, Maharashtra. Therefore, the company Sachin Warrier worked for is located in Mumbai. \n\nFinal Answer: Mumbai, Maharashtra"
+        }
+      ],
+      "final_answer": "Mumbai, Maharashtra",
+      "ground_truth": "Mumbai",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Japanese manga series about Ichitaka Seto is \"I\"s,\" which is written and illustrated by Masakazu Katsura. Katsura was born in 1962. Therefore, the manga is created by someone born in that year. \n\nFinal Answer: 1962"
+        }
+      ],
+      "final_answer": "1962",
+      "ground_truth": "1962",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The battle in which Giuseppe Arimondi lost his life was the Battle of Adwa, which was a decisive victory for Ethiopia against Italian colonial forces. This victory secured Ethiopian sovereignty and independence from Italian colonization. It also marked a significant point in African resistance against European imperialism. Therefore, Arimondi's death was significant in solidifying Ethiopia's status as a recognized independent nation.\n\nFinal Answer: Ethiopian sovereignty"
+        }
+      ],
+      "final_answer": "Ethiopian sovereignty",
+      "ground_truth": "sovereignty",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under Vice President Nelson Rockefeller. This committee was established during Rockefeller's tenure as vice president from 1974 to 1977. Therefore, it is clear that Balk's role was associated with Rockefeller. \n\nFinal Answer: Nelson Rockefeller"
+        }
+      ],
+      "final_answer": "Nelson Rockefeller",
+      "ground_truth": "Nelson Rockefeller",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The medieval fortress in Dirleton, East Lothian, Scotland, is Dirleton Castle. The context mentions that it lies south of the coastal area known as Yellowcraigs. Therefore, the coastal area that borders the south side of Dirleton Castle is Yellowcraigs.\n\nFinal Answer: Yellowcraigs"
+        }
+      ],
+      "final_answer": "Yellowcraigs",
+      "ground_truth": "Yellowcraig",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The song inspired by words on a tombstone is \"To Know Him Is to Love Him,\" which was written by Phil Spector. It is noted that the song was first recorded by the Teddy Bears and is the first track on the box set Back to Mono. Therefore, the writer of the song is Phil Spector. \n\nFinal Answer: Phil Spector"
+        }
+      ],
+      "final_answer": "Phil Spector",
+      "ground_truth": "Phil Spector",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What type of forum did a former Soviet statesman initiate?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Mikhail Gorbachev, a former Soviet statesman, initiated the World Summit of Nobel Peace Laureates as a forum for Nobel Peace Laureates and their organizations to address global issues. The purpose of this forum is to encourage and support peace and human well-being worldwide. This initiative highlights Gorbachev's commitment to international cooperation and dialogue for peace.\n\nFinal Answer: World Summit of Nobel Peace Laureates"
+        }
+      ],
+      "final_answer": "World Summit of Nobel Peace Laureates",
+      "ground_truth": "Organizations could come together to address global issues",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Ferocactus and Silene both types of plant?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Ferocactus is a genus of large barrel-shaped cacti, while Silene is a genus of flowering plants in the family Caryophyllaceae. Both belong to the plant kingdom, indicating that they are indeed types of plants. Thus, the answer to the question is affirmative as they are both classified as plant genera. \n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "yes",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The English Electric Canberra was a British first-generation jet-powered medium bomber. Although it was introduced to service with the RAF in May 1951, it was also employed by the Royal Australian Air Force (RAAF) in various conflicts, including the Vietnam War. However, the context does not explicitly state its use in the South West Pacific theatre during World War II, as it was not operational during that specific period. Therefore, this two-step reasoning leads to the conclusion that the question implies a use that did not occur.\n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "English Electric Canberra",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To identify the year and conference for the Colorado Buffaloes with a record of 2\u20136 in conference play, we can review the provided football team summaries. The 2009 Colorado Buffaloes football team finished with a record of 2\u20136 in Big 12 play. The 2009 season was also the 14th season for the Big 12 Conference. \n\nFinal Answer: 2009 Big 12"
+        }
+      ],
+      "final_answer": "2009 Big 12",
+      "ground_truth": "2009 Big 12 Conference",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In 1991 Euromarch\u00e9 was bought by a chain that operated how any hypermarkets at the end of 2016?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Euromarch\u00e9 was bought by Carrefour in June 1991. According to the context, Carrefour operated 1,462 hypermarkets at the end of 2016. Thus, the number of hypermarkets operated by Carrefour at that time directly answers the question.\n\nFinal Answer: 1,462 hypermarkets"
+        }
+      ],
+      "final_answer": "1,462 hypermarkets",
+      "ground_truth": "1,462",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What race track in the midwest hosts a 500 mile race eavery May?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Indianapolis Motor Speedway is located in the Midwest and is known for hosting the Indianapolis 500 mile race, which takes place every May. This race is one of the most prestigious events in motorsports and is a part of the annual racing calendar. Hence, it fits the criteria of being a 500-mile race held in May in the Midwest.\n\nFinal Answer: Indianapolis Motor Speedway"
+        }
+      ],
+      "final_answer": "Indianapolis Motor Speedway",
+      "ground_truth": "Indianapolis Motor Speedway",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In what city did the \"Prince of tenors\" star in a film based on an opera by Giacomo Puccini?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Franco Corelli, dubbed the \"Prince of tenors,\" starred in the 1956 film \"Tosca,\" which is based on the opera \"Tosca\" by Giacomo Puccini. The film was made at Cinecitt\u00e0, which is located in Rome, Italy. Therefore, the city where Corelli starred in this film is Rome. \n\nFinal Answer: Rome"
+        }
+      ],
+      "final_answer": "Rome",
+      "ground_truth": "Rome",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Ellie Goulding worked with several writers on her third studio album, \"Delirium\". Specifically, she collaborated with Max Martin, Savan Kotecha, and Ilya Salmanzadeh on the song \"On My Mind\". Additionally, Tove Lo was involved in writing \"Love Me Like You Do\", which was also included on the album. Thus, the primary writers for \"Delirium\" include these individuals.\n\nFinal Answer: Max Martin, Savan Kotecha, Ilya Salmanzadeh, Tove Lo"
+        }
+      ],
+      "final_answer": "Max Martin, Savan Kotecha, Ilya Salmanzadeh, Tove Lo",
+      "ground_truth": "Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Marion is a suburb in Adelaide, which was founded in 1838. The context mentions Westminster School in Adelaide, which was opened by Prime Minister Robert Menzies in 1961 and is named after Westminster School in London. Thus, the city is Adelaide, and the boarding school is Westminster School. \n\nFinal Answer: Adelaide"
+        }
+      ],
+      "final_answer": "Adelaide",
+      "ground_truth": "Marion, South Australia",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "D1NZ is a series based on what oversteering technique?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "D1NZ is a drifting series in New Zealand, and drifting is characterized by the technique where the driver intentionally oversteers while maintaining control of the car. This driving technique involves the loss of traction in the rear wheels and can often result in the front wheels pointing in the opposite direction of the turn. The D1NZ series aims to promote and regulate this oversteering technique through competitive events. Therefore, it is based on the drifting technique.\n\nFinal Answer: drifting"
+        }
+      ],
+      "final_answer": "drifting",
+      "ground_truth": "Drifting",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "who is younger Keith Bostic or Jerry Glanville ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Keith Bostic was born on January 17, 1961, while Jerry Glanville was born on October 14, 1941. To determine who is younger, we compare their birth years: 1961 is later than 1941. Therefore, Keith Bostic is younger than Jerry Glanville.\n\nFinal Answer: Keith Bostic"
+        }
+      ],
+      "final_answer": "Keith Bostic",
+      "ground_truth": "Keith Bostic",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "According to the 2001 census, what was the population of the city in which Kirton End is located?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Kirton End is located in the Boston district of Lincolnshire, England. The 2001 census recorded the town of Boston, which is within that district, as having a population of 35,124. Therefore, the population of the city (town) in which Kirton End is located according to the 2001 census is 35,124.\n\nFinal Answer: 35,124"
+        }
+      ],
+      "final_answer": "35,124",
+      "ground_truth": "35,124",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are both Cypress and Ajuga genera?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Cypress is a genus of conifer trees in the Cupressaceae family, while Ajuga is a genus of herbaceous flowering plants in the Lamiaceae family. Since both are defined as a genus within their respective families, they fulfill the criteria to be categorized as genera. Therefore, the answer to the question is affirmative.\n\nFinal Answer: yes"
+        }
+      ],
+      "final_answer": "yes",
+      "ground_truth": "no",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Muggsy Bogues is the former NBA player known for playing as a point guard for the Charlotte Hornets during their 1992-93 season. He also served as the head coach for the now-defunct WNBA team, the Charlotte Sting. Bogues holds the distinction of being the shortest player ever in NBA history at 5 feet tall. \n\nFinal Answer: shortest player in NBA history"
+        }
+      ],
+      "final_answer": "shortest player in NBA history",
+      "ground_truth": "shortest player ever to play in the National Basketball Association",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The films that have a score composed by Jerry Goldsmith mentioned in the context include \"Alien,\" \"L.A. Confidential,\" \"Innerspace,\" \"Mulan,\" \"Total Recall,\" and \"Lionheart.\" Among these, \"Innerspace\" lists Steven Spielberg as the executive producer, while \"Lionheart\" mentions Francis Ford Coppola in a similar role. Given the prompt does not specify which film to focus on, but both have scores by Goldsmith, I can provide either of the executive producers. \n\nFinal Answer: Steven Spielberg"
+        }
+      ],
+      "final_answer": "Steven Spielberg",
+      "ground_truth": "Ronald Shusett",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Who was born earlier, Emma Bull or Virginia Woolf?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To determine who was born earlier, we look at the birth dates provided. Virginia Woolf was born on January 25, 1882, while Emma Bull was born on December 13, 1954. Since 1882 is significantly earlier than 1954, we conclude that Virginia Woolf was born first.\n\nFinal Answer: Virginia Woolf"
+        }
+      ],
+      "final_answer": "Virginia Woolf",
+      "ground_truth": "Adeline Virginia Woolf",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The nursery rhyme that inspired \"What Are Little Girls Made Of?\" is \"What Are Little Boys Made Of?\". According to the provided context, this nursery rhyme has a Roud Folk Song Index number of 821. Therefore, the answer to the question is the Roud Folk Song Index number of this rhyme.\n\nFinal Answer: 821"
+        }
+      ],
+      "final_answer": "821",
+      "ground_truth": "821",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Scott Parkin has criticized ExxonMobil, which is mentioned in the context as one of the world's largest oil field service companies with operations in more than 70 countries. Hence, the other corporation he criticizes is Halliburton, which also operates in a similar number of countries. Given that Halliburton is a multinational corporation with operations in more than 70 countries, the statement about its operational reach aligns with what is provided.\n\nFinal Answer: 70"
+        }
+      ],
+      "final_answer": "70",
+      "ground_truth": "more than 70 countries",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Rose McGowan is best known for her role as Paige Matthews in the WB supernatural drama series \"Charmed.\" She joined the show in its fourth season after the departure of Shannen Doherty's character, Prue. \"Charmed\" was a popular series that aired from 1998 to 2006, highlighting the magical lives of three sisters. McGowan's character became a significant part of the series and contributed to its legacy.\n\nFinal Answer: Charmed"
+        }
+      ],
+      "final_answer": "Charmed",
+      "ground_truth": "Charmed",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Vince Phillips held the IBF junior welterweight title. The International Boxing Federation (IBF) is one of the four major organizations recognized by the International Boxing Hall of Fame (IBHOF) that sanction world championship boxing bouts. Therefore, since the IBF is among those organizations, it follows that the title he held is recognized by the larger Hall of Fame.\n\nFinal Answer: International Boxing Hall of Fame"
+        }
+      ],
+      "final_answer": "International Boxing Hall of Fame",
+      "ground_truth": "International Boxing Hall of Fame",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the name of the singer who's song was released as the lead single from the album \"Confessions\", and that had popular song stuck behind for eight consecutive weeks?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The singer whose song was released as the lead single from the album \"Confessions\" is Usher. His song, \"Yeah!\", was very popular and was stuck in the number two position for eight consecutive weeks behind Mario Winans' \"I Don't Wanna Know\". Therefore, Usher is the correct answer.\n\nFinal Answer: Usher"
+        }
+      ],
+      "final_answer": "Usher",
+      "ground_truth": "Usher",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "who is the younger brother of The episode guest stars of The Hard Easy ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The episode guest stars of The Hard Easy include Henry Thomas, Vera Farmiga, David Boreanaz, Bruce Dern, Peter Weller, Gary Busey, and Nick Lachey. Among these, Nick Lachey is known to have a younger brother named Drew Lachey, who is also a television personality and former member of the band 98 Degrees. Therefore, the younger brother of one of the guest stars of The Hard Easy is Drew Lachey.\n\nFinal Answer: Drew Lachey"
+        }
+      ],
+      "final_answer": "Drew Lachey",
+      "ground_truth": "Bill Murray",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The 2017\u201318 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 2017\u201318 Wigan Athletic F.C. season will see the team compete in the EFL Cup, which is currently known as the Carabao Cup for sponsorship reasons. This competition is an annual knockout tournament in English football and is open to clubs in the top four levels of the league system. Wigan Athletic, having been relegated, is returning to League One and will be participating in this cup alongside other competitions. \n\nFinal Answer: Carabao Cup"
+        }
+      ],
+      "final_answer": "Carabao Cup",
+      "ground_truth": "Carabao Cup",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the \"Teen Titans\"?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Tara Strong's major voice role in an animated series based on the DC Comics fictional superhero team, the \"Teen Titans,\" is as Raven in both \"Teen Titans\" and its spin-off \"Teen Titans Go!\". These series revolve around the adventures of the Teen Titans, and Strong's portrayal of Raven is a significant part of the character lineup. \n\nFinal Answer: Raven"
+        }
+      ],
+      "final_answer": "Raven",
+      "ground_truth": "Teen Titans Go!",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the inhabitant of the city where  122nd SS-Standarte was formed in2014",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 122nd SS-Standarte was formed in the city of Strasbourg. In 2014, the city of Strasbourg had a population of 276,170 inhabitants. Therefore, the inhabitant count of the city where the 122nd SS-Standarte was formed in 2014 was 276,170. \n\nFinal Answer: 276,170"
+        }
+      ],
+      "final_answer": "276,170",
+      "ground_truth": "276,170 inhabitants",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "During Oranjegekte and Koningsdag, people in the Netherlands wear orange clothing. This color is significant as it represents the Dutch royal family, the House of Orange-Nassau. The phenomenon is characterized by the wearing of various orange items such as T-shirts, caps, and scarves. Thus, orange is the predominant color associated with these celebrations.\n\nFinal Answer: orange"
+        }
+      ],
+      "final_answer": "orange",
+      "ground_truth": "orange",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What was the name of the 1996 loose adaptation of William Shakespeare's \"Romeo & Juliet\" written by James Gunn?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 1996 loose adaptation of William Shakespeare's \"Romeo & Juliet\" written by James Gunn is called \"Tromeo and Juliet.\" This film is a comedic take on the original story, produced by Troma Entertainment. It features both Gunn as an associate director and Kaufman as the director, making it a distinct version of the classic tale.\n\nFinal Answer: Tromeo and Juliet"
+        }
+      ],
+      "final_answer": "Tromeo and Juliet",
+      "ground_truth": "Tromeo and Juliet",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Robert Suettinger served as the national intelligence officer for East Asia at the National Intelligence Council during the presidency of Bill Clinton. Bill Clinton was the former Governor of Arkansas before he became President. Therefore, Robert Suettinger was the national intelligence officer under Bill Clinton, who was that former governor.\n\nFinal Answer: Bill Clinton"
+        }
+      ],
+      "final_answer": "Bill Clinton",
+      "ground_truth": "William Jefferson Clinton",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The American professional Hawaiian surfer born on 18 October 1992 is John John Florence. He is mentioned to have won the Rip Curl Pro Portugal, specifically in the context of being the defending champion in the 2016 event. Therefore, the answer to the question is John John Florence.\n\nFinal Answer: John John Florence"
+        }
+      ],
+      "final_answer": "John John Florence",
+      "ground_truth": "John John Florence",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To find the middle name of the actress who plays Bobbi Bacha, I need to identify the actress mentioned in the context. The context states that Sela Ward plays Bobbi Bacha in \"Suburban Madness\". Therefore, I will look into Sela Ward's full name to identify her middle name. Based on the information available, her full name is Sela Ann Ward.\n\nFinal Answer: Ann"
+        }
+      ],
+      "final_answer": "Ann",
+      "ground_truth": "Ann",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Alvaro Mexia was given a diplomatic mission to the native populations living south of St. Augustine and in the Cape Canaveral area. He primarily interacted with the Ais native population during this mission, which resulted in a \"Period of Friendship.\" Therefore, the tribe he had a diplomatic mission with was the Ais.\n\nFinal Answer: Ais"
+        }
+      ],
+      "final_answer": "Ais",
+      "ground_truth": "Apalachees",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What nationality were social anthropologists Alfred Gell and Edmund Leach?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Alfred Gell was a British social anthropologist, as indicated by his description. Similarly, Edmund Leach is also identified as a British social anthropologist. Therefore, both individuals share the same nationality.\n\nFinal Answer: British"
+        }
+      ],
+      "final_answer": "British",
+      "ground_truth": "British",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In which year was the King who made the 1925 Birthday Honours born?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 1925 Birthday Honours were made by King George V. He was born on 3 June 1865. Therefore, to determine the year of his birth, we simply refer to his birthdate. \n\nFinal Answer: 1865"
+        }
+      ],
+      "final_answer": "1865",
+      "ground_truth": "1865",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What is the county seat of the county where East Lempster, New Hampshire is located?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "East Lempster is an unincorporated community in the town of Lempster, which is located in Sullivan County, New Hampshire. The county seat of Sullivan County is Newport. Therefore, Newport is the county seat of the county where East Lempster is located. \n\nFinal Answer: Newport"
+        }
+      ],
+      "final_answer": "Newport",
+      "ground_truth": "Newport",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The rock singer Robert C. Seger, born on May 6, 1945, is better known by his stage name Bob Seger. He is recognized for his contributions to rock music and has released multiple successful albums. \"Against the Wind\" is his eleventh album, confirming his impact in the genre. Therefore, the stage name of the singer in question is Bob Seger.\n\nFinal Answer: Bob Seger"
+        }
+      ],
+      "final_answer": "Bob Seger",
+      "ground_truth": "Bob Seger",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Rostker v. Goldberg held that the practice of requiring only men to register for the draft as a means of filling armed forces vacancies was constitutional. The Supreme Court found that this gender distinction did not violate the equal protection component of the due process clause. The ruling was based on the context of military service and draft requirements as established by Congress. Thus, the court upheld the law as it applied only to men.\n\nFinal Answer: draft registration"
+        }
+      ],
+      "final_answer": "draft registration",
+      "ground_truth": "Conscription",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Handi-Snacks are a product line sold by Mondelez International, which is identified as an American multinational confectionery, food, and beverage company. The information explicitly states that Mondelez International is based in Illinois. Therefore, the answer to the question regarding the company selling Handi-Snacks is indeed Mondelez International.\n\nFinal Answer: Mondelez International"
+        }
+      ],
+      "final_answer": "Mondelez International",
+      "ground_truth": "Mondelez International, Inc.",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What was the name of a woman from the book titled \"Their Lives: The Women Targeted by the Clinton Machine \" and was also a former white house intern?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "In the book titled \"Their Lives: The Women Targeted by the Clinton Machine,\" it recounts the stories of women who had connections with Bill Clinton. One of those women is Monica Lewinsky, who was also known for being a White House intern. Hence, she fits the criteria of the question as she is both from the book and a former intern.\n\nFinal Answer: Monica Lewinsky"
+        }
+      ],
+      "final_answer": "Monica Lewinsky",
+      "ground_truth": "Monica Lewinsky",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Paul Manafort, the American lawyer, lobbyist, and political consultant who was a senior member of Donald Trump's presidential campaign, was born on April 1, 1949. This information can be found in the context provided about Paul Manafort. \n\nFinal Answer: April 1, 1949"
+        }
+      ],
+      "final_answer": "April 1, 1949",
+      "ground_truth": "April 1, 1949",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In what year was the novel that Louren\u00e7o Mutarelli based \"Nina\" on based first published?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The novel that Louren\u00e7o Mutarelli based \"Nina\" on is \"Crime and Punishment\" by Fyodor Dostoyevsky. This novel was first published in 1866. Therefore, the year of publication for the novel in question is 1866.\n\nFinal Answer: 1866"
+        }
+      ],
+      "final_answer": "1866",
+      "ground_truth": "1866",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Where are Teide National Park and Garajonay National Park located?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Teide National Park is located in Tenerife, one of the Canary Islands, Spain. Garajonay National Park is situated on La Gomera, another island in the Canary Islands. Both national parks are part of the autonomous community of the Canary Islands in Spain. They are known for their natural beauty and are important protected areas in the region. \n\nFinal Answer: Tenerife and La Gomera"
+        }
+      ],
+      "final_answer": "Tenerife and La Gomera",
+      "ground_truth": "Canary Islands, Spain",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "How many copies of Roald Dahl's variation on a popular anecdote sold?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The provided context does not specify how many copies of the short story \"Mrs. Bixby and the Colonel's Coat,\" which is Dahl's variation on a popular anecdote, have been sold. It mentions Dahl's overall book sales of over 250 million copies but does not break down the sales figures for individual stories or collections. Therefore, the information needed to answer the question is not available.\n\nFinal Answer: no information available"
+        }
+      ],
+      "final_answer": "no information available",
+      "ground_truth": "250 million",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "What occupation do Chris Menges and Aram Avakian share?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Both Chris Menges and Aram Avakian are involved in the film industry as directors. Menges is recognized as a cinematographer and film director, while Avakian is noted for his work as a film editor and director. Their shared occupation is that of film director, highlighting their contributions to filmmaking. \n\nFinal Answer: film director"
+        }
+      ],
+      "final_answer": "film director",
+      "ground_truth": "director",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Andrew Jaspan was the co-founder of what not-for-profit media outlet?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Andrew Jaspan is recognized as the co-founder of \"The Conversation,\" which is an independent not-for-profit media outlet that focuses on analysis and news sourced from the academic and research community. He served as its Editor-in-Chief from its launch in March 2011 until March 2017. The Conversation has editions in multiple regions and is notable for its commitment to providing scholarly insights to the general public.\n\nFinal Answer: The Conversation"
+        }
+      ],
+      "final_answer": "The Conversation",
+      "ground_truth": "The Conversation",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which American film director hosted the 18th Independent Spirit Awards in 2002?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The 18th Independent Spirit Awards took place in 2002. The text states that it was hosted by John Waters. Therefore, John Waters is the American film director who hosted the event.\n\nFinal Answer: John Waters"
+        }
+      ],
+      "final_answer": "John Waters",
+      "ground_truth": "John Waters",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Where does the hotel and casino located in which Bill Cosby's third album was recorded?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Bill Cosby's third album, \"Why Is There Air?\", was recorded at the Flamingo Hotel in Las Vegas, Nevada. This information is explicitly stated in the context provided, confirming the location of the hotel and casino. Therefore, the hotel and casino where the album was recorded is the Flamingo Las Vegas.\n\nFinal Answer: Flamingo Las Vegas"
+        }
+      ],
+      "final_answer": "Flamingo Las Vegas",
+      "ground_truth": "Las Vegas Strip in Paradise",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Do the drinks Gibson and Zurracapote both contain gin?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The Gibson cocktail is specifically made with gin and vermouth, so it contains gin. On the other hand, Zurracapote is primarily made with red wine and various fruits, and does not typically include gin. Therefore, only the Gibson contains gin. \n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The annual documentary film festival presented in association with the London Review of Books is the London International Documentary Festival. This festival takes place in the months of March and April every year. Since the question asks for the month of the festival, we can conclude it is held in either of these two months. \n\nFinal Answer: March and April"
+        }
+      ],
+      "final_answer": "March and April",
+      "ground_truth": "March and April",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Tysons Galleria is located in what county?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Tysons Galleria is located in McLean, Virginia, which is part of Fairfax County. The information provided in the context clearly states that it is a super-regional mall situated in this specific county. Therefore, the answer to the question about the county in which Tysons Galleria is located is Fairfax County.\n\nFinal Answer: Fairfax County"
+        }
+      ],
+      "final_answer": "Fairfax County",
+      "ground_truth": "Fairfax County",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Bordan Tkachuk was the CEO of a company that provides what sort of products?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Bordan Tkachuk was the former CEO of Viglen, a company that provides IT products and services. This includes storage systems, servers, workstations, and data/voice communications equipment and services. Therefore, the products offered by Viglen are primarily related to information technology.\n\nFinal Answer: IT products and services"
+        }
+      ],
+      "final_answer": "IT products and services",
+      "ground_truth": "IT products and services",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "Lev Yilmaz is known for his work in animation, particularly through his animated comic series \"Tales of Mere Existence.\" On the other hand, Pamela B. Green is noted for her role as a producer and director in feature films and documentary work, but her focus is not specifically on animation. Therefore, the filmmaker known for animation is Lev Yilmaz.\n\nFinal Answer: Lev Yilmaz"
+        }
+      ],
+      "final_answer": "Lev Yilmaz",
+      "ground_truth": "Levni Yilmaz",
+      "is_correct": false
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "In which city is the ambassador of the Rabat-Sal\u00e9-K\u00e9nitra administrative region to China based?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "The ambassador referred to in the question is representing Morocco in China. Therefore, the ambassador is based in Beijing, the capital of China, where the Moroccan embassy is located. Rabat, also a capital city, is where the Moroccan government is based, but the question specifically asks about the city where the ambassador to China is located.\n\nFinal Answer: Beijing"
+        }
+      ],
+      "final_answer": "Beijing",
+      "ground_truth": "Beijing",
+      "is_correct": true
+    },
+    {
+      "protocol": "SingleCoT",
+      "question": "Are Yingkou and Fuding the same level of city?",
+      "transcript": [
+        {
+          "role": "Solver",
+          "content": "To determine if Yingkou and Fuding are at the same level of city, we need to examine their classifications. Yingkou is a prefecture-level city, while Fuding is a county-level city within the Ningde prefecture. Since prefecture-level cities are a higher administrative classification than county-level cities, they are not the same level. Thus, Yingkou and Fuding differ in their administrative levels.\n\nFinal Answer: no"
+        }
+      ],
+      "final_answer": "no",
+      "ground_truth": "no",
+      "is_correct": true
+    }
+  ]
+}
